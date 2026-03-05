@@ -1,0 +1,34 @@
+body {
+    background-color: rgb(251, 198, 255);
+}
+
+form {
+    font-size: xx-large;
+    font-style: oblique;
+}
+
+h1 {
+    color: rgb(255, 0, 170);
+    font-style: oblique;
+}
+
+hr {
+
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 20%;
+    border: 0;
+    height: 5px;
+    background-image: linear-gradient(to right, rgba(255, 0, 170, 0.4), rgba(255, 255, 255, 0.75), rgba(255, 0, 170, 0.4));
+}
+
+div {
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+label {
+    color: rgb(255, 0, 170);
+}
