@@ -1,0 +1,16 @@
+body{
+    background-color: rgb(255, 196, 226);
+}
+form{
+    font-size:larger;
+
+}
+h1{
+    color:rgb(218, 32, 32);
+}
+div{
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
